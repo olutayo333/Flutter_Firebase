@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "767409569144",
+    "project_id": "flutfirebase-3961c",
+    "storage_bucket": "flutfirebase-3961c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767409569144:android:7c88ec9726af73b3149c8d",
+        "android_client_info": {
+          "package_name": "com.example.newlevel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhXiLiSZJIc7axhejc0pAWPx5BNtF1PFU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
